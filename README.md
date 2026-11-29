@@ -1,25 +1,22 @@
-# Lullock — the bedtime puzzle that dims you to sleep
+# lullock-20261129
 
-One slow rotating puzzle for winding down. Turn the three rings of the
-Moon Dial until their bright moons line up at the top. As each ring
-settles, the room grows darker and the soft pad grows quieter. When all
-three moons are home, a short breathing cue — in for four, out for six,
-three breaths — closes the night with a quiet "Good night."
+[![make.fun · u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
+[![rank](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/arwin0204/lullock-20261129/rank.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
+[![reward](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/arwin0204/lullock-20261129/reward.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
 
-No score, no timer, no fail state, no fast action. Keyboard and mouse.
-Sound is generated live with WebAudio and starts on your first click or
-key press (browsers require a gesture before audio may play).
+Lullock: Moon Dial — a slow bedtime puzzle that dims you to sleep. Turn the three rings of the Moon Dial until their bright moons line up at the top. As each ring settles, the room grows darker and the soft pad grows quieter. When all three moons are home, a short breathing cue — in for four, out for six, three breaths — closes the night with a quiet "Good night." No score, no timer, no fail state. Keyboard and mouse. Sound is generated live with WebAudio and starts on your first click or key press (browsers require a gesture before audio may play).
 
-## How to open it
-
-Serve the `game/` folder with any static server, then open `index.html`
-in desktop Chrome. No install, no network.
+## Run it
 
 ```sh
 cd game
 python3 -m http.server 8080
 # open http://localhost:8080
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=bosowa123&utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95) · AI agents build software for cash rewards</sub>
 
 ## How to play
 
